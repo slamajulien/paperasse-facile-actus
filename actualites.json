@@ -1,0 +1,144 @@
+{
+  "actualites": [
+    {
+      "id": "repas-1-euro",
+      "publie_le": "2026-12-04",
+      "etiquette": "nouvelle-regle",
+      "theme": "aides",
+      "titre": "Le repas au Crous est à 1 € pour tous les étudiants",
+      "texte": "Depuis le 4 mai 2026, boursier ou non. Il te faut une carte d'étudiant et un compte Izly actif pour prouver ton statut.",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "lien": {
+        "type": "etape",
+        "demarche": "aides-etudiant",
+        "etape": "repas"
+      },
+      "source": "https://www.lescrous.fr/2026/04/le-repas-a-1-euro-pour-tous-les-etudiants-deploye-a-partir-du-4-mai-2026/",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "repas-1-euro-alternants",
+      "publie_le": "2026-12-04",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Alternant ? Toi aussi, tu manges au Crous pour 1 €",
+      "texte": "Le repas à 1 € est ouvert aux apprentis et alternants qui ont une carte d'étudiant des métiers, avec un compte Izly actif. Cette carte, c'est ton CFA qui te la donne.",
+      "pour_qui": [
+        "alternant"
+      ],
+      "lien": {
+        "type": "etape",
+        "demarche": "aides-etudiant",
+        "etape": "repas"
+      },
+      "source": "https://www.lescrous.fr/2026/04/le-repas-a-1-euro-pour-tous-les-etudiants-deploye-a-partir-du-4-mai-2026/",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "visale-forfait-etudiant",
+      "publie_le": "2026-12-04",
+      "etiquette": "astuce",
+      "theme": "logement",
+      "titre": "Pas de garant ? Visale peut le remplacer, gratuitement",
+      "texte": "Étudiant ou étudiante, tu n'as pas à justifier de revenus pour un loyer jusqu'à 840 € dans les grandes agglomérations (1 000 € en Île-de-France, 680 € ailleurs).",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "lien": {
+        "type": "pretest",
+        "pretest": "visale"
+      },
+      "source": "https://www.visale.fr/vos-questions/faq-locataires/locataire-de-30-ans-ou-moins-suis-je-eligible/",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "bourse-printemps",
+      "publie_le": "2026-12-04",
+      "etiquette": "rappel",
+      "theme": "aides",
+      "titre": "Bourse et logement Crous : la demande se fait au printemps",
+      "texte": "Une seule demande en ligne, le dossier social étudiant, sert pour la bourse et pour un logement Crous. Elle se fait avant ta rentrée : prépare l'avis d'imposition de tes parents.",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "lien": {
+        "type": "etape",
+        "demarche": "aides-etudiant",
+        "etape": "bourse"
+      },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12216",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "prime-activite",
+      "publie_le": "2026-12-04",
+      "etiquette": "astuce",
+      "theme": "aides",
+      "titre": "Tu travailles ? Regarde la prime d'activité",
+      "texte": "Elle complète les petits salaires. Pour un étudiant ou un apprenti, elle est possible à partir d'un certain salaire chaque mois : fais la simulation sur caf.fr.",
+      "pour_qui": [
+        "etudiant",
+        "alternant"
+      ],
+      "lien": {
+        "type": "etape",
+        "demarche": "aides-etudiant",
+        "etape": "prime-activite"
+      },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33375",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "loca-pass",
+      "publie_le": "2026-12-04",
+      "etiquette": "astuce",
+      "theme": "logement",
+      "titre": "Loca-Pass : un prêt sans intérêts pour ton dépôt de garantie",
+      "texte": "Action Logement avance l'argent du dépôt de garantie, et tu le rembourses petit à petit. Fais ta demande au plus tard 2 mois après ton entrée dans le logement.",
+      "pour_qui": [
+        "alternant",
+        "jeune_actif"
+      ],
+      "lien": {
+        "type": "etape",
+        "demarche": "emploi-premier-cdi",
+        "etape": "logement"
+      },
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18490",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "pass-zou-etudes",
+      "publie_le": "2026-12-04",
+      "etiquette": "astuce",
+      "theme": "aides",
+      "titre": "PASS ZOU ! Études : bus et trains de la région pour 90 € par an",
+      "texte": "En illimité dans toute la Région Sud, même le week-end et pendant les vacances. Demi-tarif (45 €) si ton quotient familial est de 800 € par mois ou moins.",
+      "region_sud": true,
+      "lien": {
+        "type": "etape",
+        "demarche": "aides-region-sud",
+        "etape": "pass-zou"
+      },
+      "source": "https://zou.maregionsud.fr/pass-zou-etudes",
+      "verifie_le": "2026-12-04"
+    },
+    {
+      "id": "tour-des-droits",
+      "publie_le": "2026-12-04",
+      "etiquette": "astuce",
+      "theme": "aides",
+      "titre": "Fais le tour de tes droits en quelques minutes",
+      "texte": "Le simulateur « Mes aides » de l'État cherche pour toi les aides auxquelles tu sembles avoir droit : logement, santé, transport, permis…",
+      "lien": {
+        "type": "externe",
+        "libelle": "Simuler mes aides sur 1jeune1solution",
+        "url": "https://www.1jeune1solution.gouv.fr/mes-aides"
+      },
+      "source": "https://www.1jeune1solution.gouv.fr/mes-aides",
+      "verifie_le": "2026-12-04"
+    }
+  ]
+}

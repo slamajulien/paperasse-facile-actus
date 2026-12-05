@@ -1,0 +1,8 @@
+{
+  "name": "paperasse-facile-actus",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verifier": "node outils/verifier.mts"
+  }
+}

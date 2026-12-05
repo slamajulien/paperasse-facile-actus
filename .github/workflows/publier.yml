@@ -1,0 +1,48 @@
+# Vérifie les actus à chaque proposition (pastille verte ou rouge),
+# et les publie sur GitHub Pages quand une modification arrive sur main (après « Merge »).
+name: Vérifier et publier les actus
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Vérifier actualites.json
+        run: node outils/verifier.mts
+
+  publier:
+    needs: verifier
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer le site
+        run: |
+          mkdir _site
+          cp actualites.json _site/
+          echo '<!doctype html><meta charset="utf-8"><title>Actus Paperasse Facile</title><p>Les actus de l’appli Paperasse Facile : <a href="actualites.json">actualites.json</a></p>' > _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploiement
+        uses: actions/deploy-pages@v4

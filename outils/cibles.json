@@ -1,0 +1,159 @@
+{
+  "themes": [
+    "logement",
+    "emploi",
+    "aides"
+  ],
+  "categories": [
+    "logement",
+    "banque",
+    "assurance",
+    "mutuelle",
+    "energie",
+    "emploi"
+  ],
+  "pretests": [
+    "visale",
+    "aide-logement"
+  ],
+  "demarches": [
+    {
+      "id": "aides-etudiant",
+      "etapes": [
+        {
+          "id": "bourse"
+        },
+        {
+          "id": "repas"
+        },
+        {
+          "id": "aide-logement"
+        },
+        {
+          "id": "prime-activite"
+        },
+        {
+          "id": "tour-des-droits"
+        }
+      ]
+    },
+    {
+      "id": "aides-region-sud",
+      "etapes": [
+        {
+          "id": "pass-zou"
+        },
+        {
+          "id": "pass-sante"
+        },
+        {
+          "id": "autres-aides"
+        }
+      ]
+    },
+    {
+      "id": "emploi-alternance",
+      "etapes": [
+        {
+          "id": "type-contrat"
+        },
+        {
+          "id": "formation"
+        },
+        {
+          "id": "entreprise"
+        },
+        {
+          "id": "signer-contrat"
+        },
+        {
+          "id": "confirmer-inscription"
+        },
+        {
+          "id": "salaire"
+        },
+        {
+          "id": "aides-alternant"
+        },
+        {
+          "id": "premiers-jours"
+        }
+      ]
+    },
+    {
+      "id": "emploi-job-etudiant",
+      "etapes": [
+        {
+          "id": "rythme"
+        },
+        {
+          "id": "chercher"
+        },
+        {
+          "id": "contrat"
+        },
+        {
+          "id": "declarer"
+        },
+        {
+          "id": "aides"
+        }
+      ]
+    },
+    {
+      "id": "emploi-premier-cdi",
+      "etapes": [
+        {
+          "id": "periode-essai"
+        },
+        {
+          "id": "mutuelle"
+        },
+        {
+          "id": "transport"
+        },
+        {
+          "id": "prime-activite"
+        },
+        {
+          "id": "logement"
+        }
+      ]
+    },
+    {
+      "id": "logement-premier-appart",
+      "etapes": [
+        {
+          "id": "budget"
+        },
+        {
+          "id": "logement-etudiant-crous"
+        },
+        {
+          "id": "visale"
+        },
+        {
+          "id": "dossier-locatif"
+        },
+        {
+          "id": "recherche-visite"
+        },
+        {
+          "id": "bail-depot-garantie"
+        },
+        {
+          "id": "etat-des-lieux"
+        },
+        {
+          "id": "assurance-habitation"
+        },
+        {
+          "id": "aide-logement-caf"
+        },
+        {
+          "id": "changement-adresse"
+        }
+      ]
+    }
+  ]
+}
