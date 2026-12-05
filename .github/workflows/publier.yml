@@ -56,6 +56,6 @@ jobs:
           cp actualites.json _site/
           echo '<!doctype html><meta charset="utf-8"><title>Actus Paperasse Facile</title><p>Les actus de l’appli Paperasse Facile : <a href="actualites.json">actualites.json</a></p>' > _site/index.html
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
       - id: deploiement
         uses: actions/deploy-pages@v4
