@@ -1,0 +1,35 @@
+# Le robot de veille : chaque matin, il lit les sites officiels et propose les nouvelles actus (Pull Requests).
+# Rien n'est publié sans validation (« Merge »). Lancement à la main : onglet Actions → « Robot de veille » → Run workflow.
+name: Robot de veille
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # chaque jour à 6 h UTC (7 h à Paris en hiver)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Chercher les nouvelles actus
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "robot-veille"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node outils/veille.mts

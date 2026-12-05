@@ -9,20 +9,20 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
-  group: pages
+  group: publier-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   verifier:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
       - name: Vérifier actualites.json
@@ -30,13 +30,26 @@ jobs:
 
   publier:
     needs: verifier
-    if: github.event_name != 'pull_request'
+    # Seulement sur main : une proposition n'est jamais publiée avant « Merge ».
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Dater les actus qui viennent d'être validées
+        run: |
+          if node outils/dater.mts | tee /dev/stderr | grep -q '^modifie'; then
+            node outils/verifier.mts
+            git config user.name "robot-veille"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Date de vérification des actus validées"
+            git push
+          fi
       - name: Préparer le site
         run: |
           mkdir _site
