@@ -28,14 +28,11 @@ jobs:
       - name: Vérifier actualites.json
         run: node outils/verifier.mts
 
-  publier:
+  preparer:
     needs: verifier
     # Seulement sur main : une proposition n'est jamais publiée avant « Merge ».
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -57,5 +54,13 @@ jobs:
           echo '<!doctype html><meta charset="utf-8"><title>Actus Paperasse Facile</title><p>Les actus de l’appli Paperasse Facile : <a href="actualites.json">actualites.json</a></p>' > _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
+
+  publier:
+    needs: preparer
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
       - id: deploiement
         uses: actions/deploy-pages@v4
