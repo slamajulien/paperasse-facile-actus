@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "loyers-impayes-et-aides-au-logement-les",
+      "publie_le": "2026-12-08",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "titre": "Loyers impayés et aides au logement : les règles vont évoluer",
+      "texte": "À partir du 1 er janvier 2027, de nouvelles règles vont encadrer les situations de loyers impayés et les conditions de versement des aides personnelles au logement.  Service Public vous explique.",
+      "source": "https://www.service-public.gouv.fr/particuliers/actualites/A18832",
+      "verifie_le": "2026-12-08",
+      "a_verifier": true
+    },
+    {
       "id": "encadrement-du-niveau-des-loyers-le-dispositif",
       "publie_le": "2026-12-05",
       "etiquette": "nouveau",
