@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "resultats-des-elections-professionnelles-du-cnous",
+      "publie_le": "2026-12-11",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Résultats des élections professionnelles du Cnous et du réseau des œuvres",
+      "texte": "Les élections professionnelles du Cnous, organisées du 3 au 10 décembre 2026, ont enregistré un taux de participation de 48,07 % pour le CSA Cnous et de 37,5 % pour la CCP du Cnous.  Ce scrutin, essentiel pour le dialogue social au sein de l’établissement, a permis de renouveler les instances…",
+      "source": "https://www.lescrous.fr/2026/12/resultats-des-elections-professionnelles-du-cnous-et-du-reseau-des-oeuvres/",
+      "verifie_le": "2026-12-11",
+      "a_verifier": true
+    },
+    {
       "id": "encadrement-du-niveau-des-loyers-le-dispositif",
       "publie_le": "2026-12-05",
       "etiquette": "nouveau",
