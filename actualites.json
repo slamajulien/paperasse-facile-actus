@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "etre-etudiant-aidant",
+      "publie_le": "2026-12-15",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Être étudiant aidant",
+      "texte": "Êtr e étudiant aidant admin Lun, 14/12/2026 - 12:54",
+      "source": "https://www.etudiant.gouv.fr/fr/etre-etudiant-aidant-3135",
+      "verifie_le": "2026-12-15",
+      "a_verifier": true
+    },
+    {
       "id": "encadrement-du-niveau-des-loyers-le-dispositif",
       "publie_le": "2026-12-05",
       "etiquette": "nouveau",
