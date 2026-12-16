@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "a-cette-allure-la-le-smic-passera",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "\"À cette allure-là, le SMIC passera devant moi\" : ils gagnent à peine plus que le salaire minimum",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.franceinfo.fr/economie/a-cette-allure-la-le-smic-passera-devant-moi-ils-gagnent-a-peine-plus-que-le-salaire-minimum_8330889.html#xtor=RSS-3-%5Beconomie%2Femploi%5D",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
