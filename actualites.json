@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "tourisme-le-sud-investit-dans-son-avenir",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Tourisme : le Sud investit dans son avenir !",
+      "texte": "La Région Sud lance son OIR Tourisme pour soutenir les entreprises, créer des emplois et accompagner la transition vers un tourisme plus durable.",
+      "source": "https://www.maregionsud.fr/actualites/detail/tourisme-le-sud-investit-dans-son-avenir",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
