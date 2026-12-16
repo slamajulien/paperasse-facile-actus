@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "saisonniers-d-hiver-se-loger-et-beneficier",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "titre": "Saisonniers d’hiver : se loger et bénéficier d’aides au logement pour exercer son activité",
+      "texte": "Chaque hiver, de nombreux salariés exercent une activité saisonnière, souvent loin de chez eux.  Découvrez nos aides et solutions de logement.",
+      "source": "https://www.actionlogement.fr/actualites/saisonniers-hiver-se-loger-beneficier-aides",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
