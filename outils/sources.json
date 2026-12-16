@@ -58,14 +58,47 @@
       "url": "https://www.ouest-france.fr/rss/une",
       "tout": false,
       "presse": true
+    },
+    {
+      "nom": "maregionsud.fr",
+      "type": "page",
+      "url": "https://www.maregionsud.fr/actualites",
+      "liens": "^/actualites/detail/",
+      "base": "https://www.maregionsud.fr",
+      "max": 8,
+      "tout": false
+    },
+    {
+      "nom": "actionlogement.fr",
+      "type": "page",
+      "url": "https://www.actionlogement.fr/actualites",
+      "liens": "^/actualites/[a-z0-9-]+$",
+      "base": "https://www.actionlogement.fr",
+      "max": 8,
+      "tout": false
+    },
+    {
+      "nom": "ameli.fr",
+      "type": "page",
+      "url": "https://www.ameli.fr/assure/actualites",
+      "liens": "^/assure/actualites/[a-z0-9-]+$",
+      "base": "https://www.ameli.fr",
+      "max": 8,
+      "tout": false
+    },
+    {
+      "nom": "education.gouv.fr",
+      "url": "https://www.bing.com/news/search?q=site%3Aeducation.gouv.fr&format=rss&setlang=fr",
+      "tout": false
     }
   ],
   "sans_flux_a_surveiller_a_la_main": [
-    "caf.fr",
-    "maregionsud.fr",
+    "caf.fr (bloque les robots)",
+    "francetravail.fr (bloque les robots)",
     "visale.fr",
     "alternance.emploi.gouv.fr",
-    "francetravail.fr"
+    "enseignementsup-recherche.gouv.fr (bloque les robots)",
+    "info.gouv.fr (bloque les robots)"
   ],
   "mots_cles": [
     "etudiant",
@@ -145,7 +178,12 @@
     "sous main de justice",
     "accord cadre",
     "etudier en suisse",
-    "etudier a l etranger"
+    "etudier a l etranger",
+    "assemblee pleniere",
+    "budget 2027",
+    "proprietaire bailleur",
+    "reportage",
+    "carte cadeau"
   ],
   "themes": {
     "logement": [
@@ -183,7 +221,7 @@
   "categories_exclues": [
     "Communiqué de presse"
   ],
-  "_presse": "Sources « presse » : le robot ne propose qu'une PISTE (titre + lien). Rien n'est copié de l'article. Il faut retrouver la page officielle et la mettre dans « source » : la vérification refuse tout lien de presse.",
+  "_presse": "Presse : le robot lit l'article, suit le lien officiel qu'il cite et propose comme une actu normale, avec cette page officielle en source. Sans lien officiel, la vérification reste rouge tant qu'un journal est la source.",
   "sites_presse_refuses_comme_source": [
     "laprovence.com",
     "lemonde.fr",

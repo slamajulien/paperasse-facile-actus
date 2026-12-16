@@ -22,7 +22,7 @@ const config = lireJson('outils/sources.json');
 const cibles = lireJson('outils/cibles.json');
 const aujourdhui = new Date().toISOString().slice(0, 10);
 
-type Trouvee = { sourceNom: string; titre: string; resume: string; lien: string; date: Date; presse?: boolean };
+type Trouvee = { sourceNom: string; titre: string; resume: string; lien: string; date: Date; presse?: boolean; vuDans?: string };
 
 // ---------- Petits outils ----------
 
@@ -45,6 +45,7 @@ function decoder(texte: string): string {
     .replace(/&quot;/g, '"')
     .replace(/&#0?39;|&apos;|&rsquo;|&#8217;/g, '’')
     .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&amp;/g, '&')
     .replace(/<[^>]+>/g, ' ')
@@ -91,7 +92,40 @@ const lancer = (cmd: string, args: string[]) => execFileSync(cmd, args, { cwd: r
 
 // ---------- 1. Lire les flux ----------
 
-async function lireFlux(source: { nom: string; url: string; tout: boolean; presse?: boolean }): Promise<Trouvee[]> {
+type Source = { nom: string; url: string; tout: boolean; presse?: boolean; type?: 'page' | 'bing'; liens?: string; base?: string; max?: number };
+
+const UA_NAVIGATEUR = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36';
+const meta = (html: string, nom: string) =>
+  decoder(html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${nom}["'][^>]+content=["']([^"']*)["']`, 'i'))?.[1] ?? html.match(new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+(?:property|name)=["']${nom}["']`, 'i'))?.[1] ?? '');
+
+/** Sites sans flux RSS : on lit la page « actualités », puis chaque article (titre, résumé, date). */
+async function lirePage(source: Source): Promise<Trouvee[]> {
+  const liste = await fetch(source.url, { headers: { 'User-Agent': UA_NAVIGATEUR }, signal: AbortSignal.timeout(20000) });
+  if (!liste.ok) throw new Error(`réponse ${liste.status}`);
+  const html = await liste.text();
+  const motif = new RegExp(source.liens ?? '$^');
+  const liens = [...new Set([...html.matchAll(/href="([^"#?]+)"/g)].map((m) => m[1]).filter((h) => motif.test(h)))]
+    .map((h) => (h.startsWith('http') ? h : new URL(h, source.base ?? source.url).toString()))
+    .slice(0, source.max ?? 6);
+  const trouvees: Trouvee[] = [];
+  for (const lien of liens) {
+    try {
+      const r = await fetch(lien, { headers: { 'User-Agent': UA_NAVIGATEUR }, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) continue;
+      const page = await r.text();
+      const titre = meta(page, 'og:title') || decoder(page.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '');
+      const dateTexte = meta(page, 'article:published_time') || page.match(/<time[^>]+datetime="([^"]+)"/i)?.[1] || page.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1];
+      if (!titre) continue;
+      trouvees.push({ sourceNom: source.nom, titre, resume: meta(page, 'og:description') || meta(page, 'description'), lien: nettoyerLien(lien), date: dateTexte ? new Date(dateTexte) : new Date() });
+    } catch {
+      // une page illisible : on passe à la suivante
+    }
+  }
+  return trouvees;
+}
+
+async function lireFlux(source: Source): Promise<Trouvee[]> {
+  if (source.type === 'page') return lirePage(source);
   const reponse = await fetch(source.url, {
     headers: { 'User-Agent': 'Mozilla/5.0 (veille Paperasse Facile)' },
     signal: AbortSignal.timeout(20000),
@@ -104,11 +138,40 @@ async function lireFlux(source: { nom: string; url: string; tout: boolean; press
     const lien = champ(bloc, 'link');
     const dateTexte = champ(bloc, 'pubDate') ?? champ(bloc, 'dc:date');
     if (!titre || !lien || !dateTexte) return [];
+    // Flux « Bing Actualités » (pour les sites de l'État qui bloquent les robots) : la vraie adresse est dans « url= ».
+    const vraiLien = lien.includes('bing.com/news/apiclick') ? decodeURIComponent(lien.match(/[?&;]url=([^&]+)/)?.[1] ?? '') : lien;
+    if (!vraiLien) return [];
     // Les communiqués de presse (nominations, budgets…) parlent rarement à un étudiant : on les saute.
     const categories = (bloc.match(/<category[^>]*>[\s\S]*?<\/category>/g) ?? []).map((c) => decoder(c));
     if (categories.some((c) => (config.categories_exclues as string[]).includes(c))) return [];
-    return [{ sourceNom: source.nom, titre, resume: decoder(champ(bloc, 'description') ?? '') || decoder(champ(bloc, 'content:encoded') ?? ''), lien: nettoyerLien(lien), date: new Date(decoder(dateTexte)), presse: source.presse }];
+    return [{ sourceNom: source.nom, titre, resume: decoder(champ(bloc, 'description') ?? '') || decoder(champ(bloc, 'content:encoded') ?? ''), lien: nettoyerLien(vraiLien), date: new Date(decoder(dateTexte)), presse: source.presse }];
   });
+}
+
+/** Presse : on lit l'article et on cherche la page officielle qu'il cite. Si on la trouve, c'est elle qui devient la source. */
+const HOTES_OFFICIELS = /^(?:[a-z0-9-]+\.)*(gouv\.fr|service-public\.fr|caf\.fr|francetravail\.fr|ameli\.fr|visale\.fr|actionlogement\.fr|maregionsud\.fr|lescrous\.fr|urssaf\.fr|msa\.fr|legifrance\.gouv\.fr)$/;
+async function suivreLeLienOfficiel(t: Trouvee): Promise<void> {
+  try {
+    const r = await fetch(t.lien, { headers: { 'User-Agent': UA_NAVIGATEUR }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) return;
+    const page = await r.text();
+    const officiel = [...page.matchAll(/href="(https:\/\/[^"#]+)"/g)]
+      .map((m) => m[1])
+      .find((u) => {
+        const x = new URL(u);
+        return HOTES_OFFICIELS.test(x.hostname) && x.pathname.length > 8 && !/legifrance|\.pdf$/.test(u);
+      });
+    if (!officiel) return;
+    const op = await fetch(officiel, { headers: { 'User-Agent': UA_NAVIGATEUR }, signal: AbortSignal.timeout(20000) });
+    if (!op.ok) return;
+    const html = await op.text();
+    t.vuDans = t.lien;
+    t.lien = nettoyerLien(officiel);
+    t.resume = meta(html, 'og:description') || meta(html, 'description');
+    t.presse = false;
+  } catch {
+    // pas grave : la proposition garde le lien de l'article
+  }
 }
 
 // ---------- 2. Ce qui est déjà connu ----------
@@ -133,10 +196,10 @@ function proposer(t: Trouvee, actu: Record<string, unknown>) {
   fichier.actualites.unshift(actu);
   writeFileSync(join(racine, 'actualites.json'), JSON.stringify(fichier, null, 2) + '\n');
   lancer('git', ['add', 'actualites.json']);
-  lancer('git', ['commit', '-m', `${t.presse ? 'Piste presse' : 'Actu proposée'} : ${t.titre}`]);
+  lancer('git', ['commit', '-m', `Actu proposée : ${t.titre}`]);
   lancer('git', ['push', '-u', 'origin', branche]);
   const corps = (t.presse ? [
-    '## 📰 Piste trouvée dans la presse (pas une source officielle)',
+    '## 📰 Actu repérée dans la presse',
     '',
     `**Article** : ${t.lien} (${t.sourceNom}, ${t.date.toISOString().slice(0, 10)})`,
     '',
@@ -149,6 +212,7 @@ function proposer(t: Trouvee, actu: Record<string, unknown>) {
     `**Thème** : ${actu.theme}`,
   ] : [
     '## 🤖 Actu proposée par le robot de veille',
+    ...(t.vuDans ? ['', `📰 Repérée dans la presse : ${t.vuDans} — le robot a suivi le lien officiel cité dans l’article (c’est lui, la source).`] : []),
     '',
     `**Titre** : ${actu.titre}`,
     '',
@@ -175,7 +239,7 @@ function proposer(t: Trouvee, actu: Record<string, unknown>) {
     '',
     'Mode d’emploi complet : `docs/valider-les-actus.md` dans le dépôt de l’appli.',
   ]).join('\n');
-  lancer('gh', ['pr', 'create', '--base', 'main', '--head', branche, '--title', `${t.presse ? 'Piste presse' : 'Actu proposée'} : ${t.titre}`, '--body', corps]);
+  lancer('gh', ['pr', 'create', '--base', 'main', '--head', branche, '--title', `Actu proposée : ${t.titre}`, '--body', corps]);
   // Une proposition créée par le robot ne lance pas seule la vérification : on la lance à la main (pastille ✅/❌).
   lancer('gh', ['workflow', 'run', 'publier.yml', '--ref', branche]);
   lancer('git', ['switch', 'main']);
@@ -223,6 +287,8 @@ const choisies = [
   ...triees.filter((t) => !t.presse).slice(0, config.propositions_max_par_jour),
   ...triees.filter((t) => t.presse).slice(0, config.pistes_presse_max_par_jour ?? 2),
 ];
+
+for (const t of choisies) if (t.presse) await suivreLeLienOfficiel(t);
 
 const ids = new Set<string>((lireJson('actualites.json').actualites as { id: string }[]).map((a) => a.id));
 let nb = 0;
