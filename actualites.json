@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "dans-les-mba-face-a-la-multiplicite",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Dans les MBA, face à la multiplicité des crises, le développement durable en perte de vitesse",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/campus/article/2026/12/16/dans-les-mba-face-a-la-multiplicite-des-crises-le-developpement-durable-en-perte-de-vitesse_6822196_4401467.html",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
