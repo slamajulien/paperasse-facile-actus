@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "sante-parce-que-se-soigner-ne-doit",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Santé: parce que se soigner ne doit pas dépendre de son code postal",
+      "texte": "Trouver un médecin près de chez soi, accéder au dépistage ou trouver de l’aide quand on va mal : selon l’endroit où l’on vit, ces démarches ne sont pas toujours aussi simples.  Avec sa feuille de route santé de proximité 2027-2030, la Région Sud prévoit de consacrer 5 millions d’euros par an à…",
+      "source": "https://www.maregionsud.fr/actualites/detail/sante-parce-que-se-soigner-ne-doit-pas-dependre-de-son-code-postal",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
