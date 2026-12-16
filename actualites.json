@@ -2,7 +2,7 @@
   "actualites": [
     {
       "id": "etre-etudiant-aidant",
-      "publie_le": "2026-12-15",
+      "publie_le": "2026-12-16",
       "etiquette": "nouveau",
       "theme": "aides",
       "pour_qui": [
@@ -11,8 +11,7 @@
       "titre": "Étudiant aidant : aménagements d'études et aide pour la bourse",
       "texte": "Si tu aides régulièrement un proche en perte d'autonomie, ton établissement peut aménager tes études (emploi du temps, examens, dispense d'assiduité) : demande-lui. Si tu aides un parent en situation de handicap, tu as aussi 4 points de charge en plus pour la bourse sur critères sociaux.",
       "source": "https://www.etudiant.gouv.fr/fr/etre-etudiant-aidant-3135",
-      "verifie_le": "2026-12-15",
-      "a_verifier": true
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "encadrement-du-niveau-des-loyers-le-dispositif",
