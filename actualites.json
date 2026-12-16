@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "la-region-sud-mobilisee-pour-la-souverainete",
+      "publie_le": "2026-12-16",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "La Région Sud mobilisée pour la souveraineté industrielle et la reconquête économique française",
+      "texte": "La Région Sud agit pour renforcer la souveraineté industrielle et économique française.  Découvrez ses engagements pour soutenir l’industrie et les entreprises.",
+      "source": "https://www.maregionsud.fr/actualites/detail/souverainete-industrielle-la-region-sud-au-coeur-de-la-reconquete-economique-francaise",
+      "verifie_le": "2026-12-16",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
