@@ -22,7 +22,7 @@ const config = lireJson('outils/sources.json');
 const cibles = lireJson('outils/cibles.json');
 const aujourdhui = new Date().toISOString().slice(0, 10);
 
-type Trouvee = { sourceNom: string; titre: string; resume: string; lien: string; date: Date };
+type Trouvee = { sourceNom: string; titre: string; resume: string; lien: string; date: Date; presse?: boolean };
 
 // ---------- Petits outils ----------
 
@@ -91,7 +91,7 @@ const lancer = (cmd: string, args: string[]) => execFileSync(cmd, args, { cwd: r
 
 // ---------- 1. Lire les flux ----------
 
-async function lireFlux(source: { nom: string; url: string; tout: boolean }): Promise<Trouvee[]> {
+async function lireFlux(source: { nom: string; url: string; tout: boolean; presse?: boolean }): Promise<Trouvee[]> {
   const reponse = await fetch(source.url, {
     headers: { 'User-Agent': 'Mozilla/5.0 (veille Paperasse Facile)' },
     signal: AbortSignal.timeout(20000),
@@ -107,7 +107,7 @@ async function lireFlux(source: { nom: string; url: string; tout: boolean }): Pr
     // Les communiqués de presse (nominations, budgets…) parlent rarement à un étudiant : on les saute.
     const categories = (bloc.match(/<category[^>]*>[\s\S]*?<\/category>/g) ?? []).map((c) => decoder(c));
     if (categories.some((c) => (config.categories_exclues as string[]).includes(c))) return [];
-    return [{ sourceNom: source.nom, titre, resume: decoder(champ(bloc, 'description') ?? '') || decoder(champ(bloc, 'content:encoded') ?? ''), lien: nettoyerLien(lien), date: new Date(decoder(dateTexte)) }];
+    return [{ sourceNom: source.nom, titre, resume: decoder(champ(bloc, 'description') ?? '') || decoder(champ(bloc, 'content:encoded') ?? ''), lien: nettoyerLien(lien), date: new Date(decoder(dateTexte)), presse: source.presse }];
   });
 }
 
@@ -133,9 +133,21 @@ function proposer(t: Trouvee, actu: Record<string, unknown>) {
   fichier.actualites.unshift(actu);
   writeFileSync(join(racine, 'actualites.json'), JSON.stringify(fichier, null, 2) + '\n');
   lancer('git', ['add', 'actualites.json']);
-  lancer('git', ['commit', '-m', `Actu proposée : ${t.titre}`]);
+  lancer('git', ['commit', '-m', `${t.presse ? 'Piste presse' : 'Actu proposée'} : ${t.titre}`]);
   lancer('git', ['push', '-u', 'origin', branche]);
-  const corps = [
+  const corps = (t.presse ? [
+    '## 📰 Piste trouvée dans la presse (pas une source officielle)',
+    '',
+    `**Article** : ${t.lien} (${t.sourceNom}, ${t.date.toISOString().slice(0, 10)})`,
+    '',
+    '⚠️ **Ne publie jamais un lien de presse.** Lis l’article, puis cherche la **page officielle** qui confirme (service-public.gouv.fr, etudiant.gouv.fr, caf.fr, francetravail.fr, maregionsud.fr…).',
+    'Si tu la trouves : édite `actualites.json`, remplace `"source"` par la page officielle, écris `"titre"` et `"texte"` toi-même (ou demande à Claude : « Réécris les actus à valider »), puis Merge.',
+    'Si tu ne la trouves pas, ou si l’info est douteuse : **Close pull request**. La pastille reste ❌ rouge tant que la source est un journal.',
+    '',
+    `**Titre de l’article** : ${actu.titre}`,
+    '',
+    `**Thème** : ${actu.theme}`,
+  ] : [
     '## 🤖 Actu proposée par le robot de veille',
     '',
     `**Titre** : ${actu.titre}`,
@@ -162,8 +174,8 @@ function proposer(t: Trouvee, actu: Record<string, unknown>) {
     '3. **Merge pull request** pour publier (la date de vérification se met toute seule), ou **Close pull request** pour refuser.',
     '',
     'Mode d’emploi complet : `docs/valider-les-actus.md` dans le dépôt de l’appli.',
-  ].join('\n');
-  lancer('gh', ['pr', 'create', '--base', 'main', '--head', branche, '--title', `Actu proposée : ${t.titre}`, '--body', corps]);
+  ]).join('\n');
+  lancer('gh', ['pr', 'create', '--base', 'main', '--head', branche, '--title', `${t.presse ? 'Piste presse' : 'Actu proposée'} : ${t.titre}`, '--body', corps]);
   // Une proposition créée par le robot ne lance pas seule la vérification : on la lance à la main (pastille ✅/❌).
   lancer('gh', ['workflow', 'run', 'publier.yml', '--ref', branche]);
   lancer('git', ['switch', 'main']);
@@ -197,7 +209,7 @@ for (const source of config.sources) {
 
 // Une même actu peut être sur 2 sites : on garde la première vue.
 const vues = new Set<string>();
-const choisies = candidates
+const triees = candidates
   .sort((a, b) => b.date.getTime() - a.date.getTime())
   .filter((t) => {
     const cle = normaliser(t.titre);
@@ -205,7 +217,12 @@ const choisies = candidates
     vues.add(cle);
     return true;
   })
-  .slice(0, config.propositions_max_par_jour);
+  ;
+// Les sites officiels d'abord ; la presse n'a droit qu'à 2 pistes par jour pour ne pas noyer le reste.
+const choisies = [
+  ...triees.filter((t) => !t.presse).slice(0, config.propositions_max_par_jour),
+  ...triees.filter((t) => t.presse).slice(0, config.pistes_presse_max_par_jour ?? 2),
+];
 
 const ids = new Set<string>((lireJson('actualites.json').actualites as { id: string }[]).map((a) => a.id));
 let nb = 0;
@@ -216,7 +233,8 @@ for (const t of choisies) {
     etiquette: 'nouveau',
     ...deviner(normaliser(`${t.titre} ${t.resume}`)),
     titre: t.titre,
-    texte: deuxPhrases(t.resume),
+    // Presse : on ne recopie rien de l'article, juste une piste à vérifier sur un site officiel.
+    texte: t.presse ? 'À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».' : deuxPhrases(t.resume),
     source: t.lien,
     verifie_le: aujourdhui,
     a_verifier: true,

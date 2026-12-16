@@ -20,7 +20,15 @@ try {
   process.exit(1);
 }
 
-const erreurs = verifierActualites(brut, cibles.demarches, cibles.themes, cibles.categories, cibles.pretests);
+const sources = JSON.parse(readFileSync(join(racine, 'outils', 'sources.json'), 'utf8'));
+const refuses: string[] = sources.sites_presse_refuses_comme_source ?? [];
+const erreursPresse = ((brut as { actualites?: { id?: string; source?: string }[] }).actualites ?? []).flatMap((a) => {
+  const hote = (a.source ?? '').replace(/^https:\/\/(www\.)?/, '').split('/')[0];
+  return refuses.some((r) => hote === r || hote.endsWith(`.${r}`))
+    ? [`actu ${a.id} : la source est un journal (${hote}). Remplace-la par la page officielle.`]
+    : [];
+});
+const erreurs = erreursPresse.concat(verifierActualites(brut, cibles.demarches, cibles.themes, cibles.categories, cibles.pretests));
 const nb = (brut as { actualites?: unknown[] }).actualites?.length ?? 0;
 if (erreurs.length > 0) {
   console.error(`✗ ${erreurs.length} problème(s) :\n- ${erreurs.join('\n- ')}`);

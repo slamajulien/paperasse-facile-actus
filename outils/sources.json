@@ -17,12 +17,52 @@
       "nom": "lescrous.fr",
       "url": "https://www.lescrous.fr/feed/",
       "tout": false
+    },
+    {
+      "nom": "travail-emploi.gouv.fr",
+      "url": "https://travail-emploi.gouv.fr/rss.xml",
+      "tout": false
+    },
+    {
+      "nom": "La Provence (presse)",
+      "url": "https://www.laprovence.com/rss/actualites.xml",
+      "tout": false,
+      "presse": true
+    },
+    {
+      "nom": "Le Monde, campus (presse)",
+      "url": "https://www.lemonde.fr/campus/rss_full.xml",
+      "tout": false,
+      "presse": true
+    },
+    {
+      "nom": "Le Monde, éducation (presse)",
+      "url": "https://www.lemonde.fr/education/rss_full.xml",
+      "tout": false,
+      "presse": true
+    },
+    {
+      "nom": "franceinfo, emploi (presse)",
+      "url": "https://www.francetvinfo.fr/economie/emploi.rss",
+      "tout": false,
+      "presse": true
+    },
+    {
+      "nom": "L'Étudiant (presse)",
+      "url": "https://www.letudiant.fr/rss.xml",
+      "tout": false,
+      "presse": true
+    },
+    {
+      "nom": "Ouest-France (presse)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "tout": false,
+      "presse": true
     }
   ],
   "sans_flux_a_surveiller_a_la_main": [
     "caf.fr",
     "maregionsud.fr",
-    "actionlogement.fr",
     "visale.fr",
     "alternance.emploi.gouv.fr",
     "francetravail.fr"
@@ -94,7 +134,18 @@
     "directrices generales",
     "pour les entreprises",
     "votre maison",
-    "proprietaires bailleurs"
+    "proprietaires bailleurs",
+    "prepa",
+    "classes prepa",
+    "ecole d ingenieurs",
+    "grandes ecoles",
+    "concours",
+    "rapports",
+    "elections professionnelles",
+    "sous main de justice",
+    "accord cadre",
+    "etudier en suisse",
+    "etudier a l etranger"
   ],
   "themes": {
     "logement": [
@@ -131,5 +182,21 @@
   },
   "categories_exclues": [
     "Communiqué de presse"
-  ]
+  ],
+  "_presse": "Sources « presse » : le robot ne propose qu'une PISTE (titre + lien). Rien n'est copié de l'article. Il faut retrouver la page officielle et la mettre dans « source » : la vérification refuse tout lien de presse.",
+  "sites_presse_refuses_comme_source": [
+    "laprovence.com",
+    "lemonde.fr",
+    "francetvinfo.fr",
+    "letudiant.fr",
+    "ouest-france.fr",
+    "lefigaro.fr",
+    "20minutes.fr",
+    "leparisien.fr",
+    "liberation.fr",
+    "bfmtv.com",
+    "lci.fr",
+    "lesechos.fr"
+  ],
+  "pistes_presse_max_par_jour": 2
 }
