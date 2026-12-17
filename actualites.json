@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "lucie-rico-remporte-le-prix-roman-des",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Lucie Rico remporte le Prix Roman des étudiants 2026 pour \"Mais que fait ce sang sur le pull de Jennifer ?\"",
+      "texte": "Luc ie Rico remporte le Prix Roman des étudiants 2026 pour \"Mais que fait ce sang sur le pull de Jennifer ? \" floriane.",
+      "source": "https://www.etudiant.gouv.fr/fr/lucie-rico-remporte-le-prix-roman-des-etudiants-2026-pour-mais-que-fait-ce-sang-sur-le-pull-de-3440",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
