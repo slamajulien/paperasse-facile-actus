@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "cris-intimidations-aboiements-de-chien-la-justice",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "titre": "Cris, intimidations, aboiements de chien : la justice ordonne l’expulsion d’une locataire après des années de nuisances",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/societe/justice/cris-intimidations-aboiements-de-chien-la-justice-ordonne-lexpulsion-dune-locataire-apres-des-annees-de-nuisances-c94332ce-fa13-11f1-bbd0-6bb8f0abefa4",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
