@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "pensions-alimentaires-la-reglementation-sur-le-rem",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Pensions alimentaires : la réglementation sur le remboursement des impayés évolue",
+      "texte": "En cas de non-versement d’une pension alimentaire, une procédure de recouvrement des impayés peut être mise en place, notamment par un service géré par la Caf et la MSA.  Un décret du 8 décembre 2026 a allongé la durée possible de remboursement des pensions alimentaires impayées, qui sont…",
+      "source": "https://www.service-public.gouv.fr/particuliers/actualites/A19191",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
