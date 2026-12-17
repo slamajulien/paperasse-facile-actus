@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "la-certification-relative-aux-competences-de-maitr",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "La certification relative aux compétences de maître d’apprentissage/tuteur",
+      "texte": "Dans le cadre du plan de transformation de l’apprentissage du 9 février 2018 (mesure 18) et de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, le ministère du Travail a créé la certification relative aux compétences de maître d’apprentissage/tuteur.",
+      "source": "https://travail-emploi.gouv.fr/la-certification-relative-aux-competences-de-maitre-dapprentissagetuteur",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
