@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "un-immense-soulagement-un-jeune-chien-secouru",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "« Un immense soulagement » : un jeune chien secouru après être resté coincé 30 heures sur une falaise en Écosse",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/societe/animaux/chien/un-immense-soulagement-un-jeune-chien-secouru-apres-etre-reste-coince-30-heures-sur-une-falaise-en-ecosse-8a880fb2-fa10-11f1-bbd0-6bb8f0abefa4",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
