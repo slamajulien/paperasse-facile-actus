@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "qualite-de-service-aux-usagers-une-double",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Qualité de service aux usagers : une double distinction nationale pour la Région Sud",
+      "texte": "Une double distinction nationale pour la Région Sud, récompensée pour son engagement en faveur d’un service public plus simple, accessible et proche des habitants.",
+      "source": "https://www.maregionsud.fr/actualites/detail/qualite-de-service-aux-usagers-la-region-sud-decroche-la-premiere-place-du-barometre-afnor",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
