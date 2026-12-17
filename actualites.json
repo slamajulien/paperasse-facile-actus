@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "les-stages-etudiants-en-milieu-professionnel",
+      "publie_le": "2026-12-17",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Les stages étudiants en milieu professionnel",
+      "texte": "Les stages font l'objet entre le stagiaire, l’organisme d'accueil (entreprise, association, etc. ) et l'établissement d'enseignement d'une convention tripartite et doivent être intégrés à un cursus pédagogique scolaire ou universitaire.",
+      "source": "https://travail-emploi.gouv.fr/les-stages-etudiants-en-milieu-professionnel",
+      "verifie_le": "2026-12-17",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
