@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "le-smic-salaire-minimum-de-croissance",
+      "publie_le": "2026-12-18",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Le SMIC (salaire minimum de croissance)",
+      "texte": "Le salaire minimum de croissance (SMIC) est le salaire horaire en dessous duquel il est interdit de rémunérer un salarié et ce, quelle que soit la forme de sa rémunération (au temps, au rendement, à la tâche, à la pièce, à la commission ou au pourboire).  Le SMIC assure aux salariés dont les…",
+      "source": "https://travail-emploi.gouv.fr/le-smic-salaire-minimum-de-croissance",
+      "verifie_le": "2026-12-18",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
