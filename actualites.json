@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "l-avenir-de-l-entreprise-s-ecrit",
+      "publie_le": "2026-12-18",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "L'avenir de l'entreprise s'écrit avec les jeunes",
+      "texte": "À résumer en 2 phrases à partir de la source.",
+      "source": "https://travail-emploi.gouv.fr/lavenir-de-lentreprise-secrit-avec-les-jeunes",
+      "verifie_le": "2026-12-18",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
