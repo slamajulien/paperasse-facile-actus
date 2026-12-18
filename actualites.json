@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "le-job-d-ete-les-formalites-et",
+      "publie_le": "2026-12-18",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Le job d'été : les formalités et les obligations",
+      "texte": "Dès lors qu'ils ont plus de 14 ans, les jeunes peuvent être embauchés dans le cadre d'un job d'été, à condition, s'ils ont moins de 16 ans, de disposer d'un nombre de jours minimum de vacances scolaires.  Des règles particulières doivent être respectées.",
+      "source": "https://travail-emploi.gouv.fr/le-job-dete-les-formalites-et-les-obligations",
+      "verifie_le": "2026-12-18",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
