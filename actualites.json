@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "trophees-du-sud-2026-les-resultats-du",
+      "publie_le": "2026-12-19",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Trophées du Sud 2026 : les résultats du vote | Région Sud",
+      "texte": "Les résultats des Trophées du Sud 2026 sont dévoilés !  Découvrez les quatre projets que vous avez choisis pour leur impact sur votre quotidien.",
+      "source": "https://www.maregionsud.fr/actualites/detail/et-les-laureats-des-trophees-du-sud-sont",
+      "verifie_le": "2026-12-19",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
