@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "ll-a-tout-pour-decouvrir-l-amour",
+      "publie_le": "2026-12-19",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "« ll a tout pour découvrir l’amour »: un agriculteur vendéen de 29 ans participe à la prochaine saison de « L’amour est dans le pré » sur M6",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://programmetv.ouest-france.fr/divers/telerealite/l-amour-est-dans-le-pre-m96227566/ll-a-tout-pour-decouvrir-lamour-un-agriculteur-vendeen-de-29-ans-participe-a-la-prochaine-saison-de-lamour-est-dans-le-pre-sur-m6-bf7702dc-fb87-11f1-ac39-07ca3283b1bc",
+      "verifie_le": "2026-12-19",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
