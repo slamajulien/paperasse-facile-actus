@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "real-madrid-je-n-ai-pas-parle",
+      "publie_le": "2026-12-19",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Real Madrid. « Je n’ai pas parlé avec lui et ne compte pas le faire » : Mourinho ferme « encore plus » la porte à un départ d’Endrick",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/sport/football/espagne/real-madrid/real-madrid-je-nai-pas-parle-avec-lui-et-ne-compte-pas-le-faire-mourinho-ferme-encore-plus-la-porte-a-un-depart-dendrick-165ddd06-fb9b-11f1-a606-fb5dc38b9a4b",
+      "verifie_le": "2026-12-19",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
