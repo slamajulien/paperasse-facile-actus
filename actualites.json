@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "du-champ-a-l-assiette-la-region",
+      "publie_le": "2026-12-19",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Du champ à l’assiette : la Région Sud aux côtés de ceux qui nous nourrissent",
+      "texte": "A Saint-Rémy-de-Provence et Châteaurenard, François de Canson réaffirme le soutien de la Région Sud aux agriculteurs, à l’innovation et à la souveraineté alimentaire.",
+      "source": "https://www.maregionsud.fr/actualites/detail/du-champ-a-lassiette-la-region-sud-aux-cotes-de-ceux-qui-nous-nourrissent",
+      "verifie_le": "2026-12-19",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
