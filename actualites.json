@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "j-ai-entendu-une-grande-rafale-a",
+      "publie_le": "2026-12-20",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "« J’ai entendu une grande rafale » : à Lille, un homme tué par balles et deux autres blessés près d’un point de deal",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/societe/faits-divers/jai-entendu-une-grande-rafale-a-lille-un-homme-tue-par-balles-et-deux-autres-blesses-pres-dun-point-de-deal-8df05fda-fc61-11f1-a606-fb5dc38b9a4b",
+      "verifie_le": "2026-12-20",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
