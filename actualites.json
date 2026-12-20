@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "cyclisme-a-plus-de-32-km-h",
+      "publie_le": "2026-12-20",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Cyclisme. À plus de 32 km/h en montée, Tadej Pogacar bat son record mais se fait rappeler à l’ordre par la police espagnole",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/sport/cyclisme/tadej-pogacar/cyclisme-a-plus-de-32-km-h-en-montee-tadej-pogacar-bat-son-record-mais-se-fait-rappeler-a-lordre-par-la-police-espagnole-b58f53a4-fc64-11f1-ac39-07ca3283b1bc",
+      "verifie_le": "2026-12-20",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
