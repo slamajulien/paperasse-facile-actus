@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "nouvel-emploi-le-reflexe-action-logement-services",
+      "publie_le": "2026-12-22",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "titre": "Nouvel emploi : le réflexe Action Logement Services pour vous accompagner",
+      "texte": "Vous commencez une nouvelle activité professionnelle et vous souhaitez bénéficier d’un logement, d’aides au logement et de services permettant d’alléger vos dépenses ?  Découvrez comment nous pouvons vous accompagner.",
+      "source": "https://www.actionlogement.fr/actualites/nouvel-emploi-accompagnement-action-logement",
+      "verifie_le": "2026-12-22",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
