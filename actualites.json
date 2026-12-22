@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "en-italie-le-gouvernement-veut-autoriser-l",
+      "publie_le": "2026-12-22",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "En Italie, le gouvernement veut autoriser l’aspersion des manifestants violents avec des colorants pour mieux les identifier",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/europe/italie/en-italie-le-gouvernement-veut-autoriser-laspersion-des-manifestants-violents-avec-des-colorants-pour-mieux-les-identifier-8e5a0d9a-fc98-11f1-ac39-07ca3283b1bc",
+      "verifie_le": "2026-12-22",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
