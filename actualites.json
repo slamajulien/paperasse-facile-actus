@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "certains-vont-croire-que-le-loup-est",
+      "publie_le": "2026-12-24",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "\"Certains vont croire que le loup est vegan\", des éleveurs ovins d'Auvergne-Rhône-Alpes dénoncent la nouvelle publicité d'Intermarché avec le loup \"Mal Aimé\"",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/certains-vont-croire-que-le-loup-est-vegan-des-eleveurs-ovins-d-auvergne-rhone-alpes-denoncent-la-nouvelle-publicite-d-intermarche-avec-le-loup-mal-aime_8342732.html#xtor=RSS-3-%5Beconomie%2Femploi%5D",
+      "verifie_le": "2026-12-24",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
