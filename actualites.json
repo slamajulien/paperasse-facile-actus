@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "un-homme-poignarde-a-mort-par-un",
+      "publie_le": "2026-12-24",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Un homme poignardé à mort par un résident dans le hall d’un immeuble près de Nancy",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.ouest-france.fr/societe/faits-divers/un-homme-poignarde-a-mort-par-un-resident-dans-le-hall-dun-immeuble-pres-de-nancy-436b3ea2-ff91-11f1-941a-fad2d65d6924",
+      "verifie_le": "2026-12-24",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
