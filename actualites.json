@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "licence-portail-sante-les-details-de-la",
+      "publie_le": "2026-12-25",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Licence portail santé : les détails de la LPS soins infirmiers",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.letudiant.fr/etudes/medecine-sante/licence-portail-sante-les-details-de-la-lps-soins-infirmiers.html",
+      "verifie_le": "2026-12-25",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
