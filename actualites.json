@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "plongee-dans-les-facs-occupees-ou-une",
+      "publie_le": "2026-12-26",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Plongée dans les facs occupées, où une jeunesse se politise et s’invente un autre monde : « Je ne savais pas qu’on pouvait s’éduquer comme ça »",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html",
+      "verifie_le": "2026-12-26",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
