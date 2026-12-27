@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "c-est-insupportable-de-voir-les-femmes",
+      "publie_le": "2026-12-27",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "« C’est insupportable de voir les femmes cantonnées au rôle de mère ou de religieuse » : ces jeunes catholiques qui dénoncent la culture patriarcale de l’Eglise",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/campus/article/2026/12/27/c-est-insupportable-de-voir-les-femmes-cantonnees-au-role-de-mere-ou-de-religieuse-ces-jeunes-catholiques-qui-denoncent-la-culture-patriarcale-de-l-eglise_6825694_4401467.html",
+      "verifie_le": "2026-12-27",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
