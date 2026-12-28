@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "mateo-22-ans-paludier-1-500-euros",
+      "publie_le": "2026-12-28",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Matéo, 22 ans, paludier, 1 500 euros par mois : « Je n’ai pas l’impression de travailler, j’ai le sentiment d’être plus libre en plein air »",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/campus/article/2026/12/28/mateo-22-ans-paludier-1-500-euros-par-mois-je-n-ai-pas-l-impression-de-travailler-j-ai-le-sentiment-d-etre-plus-libre-en-plein-air_6826025_4401467.html",
+      "verifie_le": "2026-12-28",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
