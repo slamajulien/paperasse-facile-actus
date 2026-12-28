@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "derriere-le-droit-de-vote-a-16",
+      "publie_le": "2026-12-28",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "titre": "Derrière le droit de vote à 16 ans, la question de la place des jeunes dans la démocratie",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.letudiant.fr/lycee/derriere-le-droit-de-vote-a-16-ans-la-question-de-la-place-des-jeunes-dans-la-democratie.html",
+      "verifie_le": "2026-12-28",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
