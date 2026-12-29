@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "l-enseignement-superieur-a-accueilli-32-000",
+      "publie_le": "2026-12-29",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/campus/article/2026/12/28/l-enseignement-superieur-a-accueilli-32-000-etudiants-supplementaires-en-2025-2026_6826085_4401467.html",
+      "verifie_le": "2026-12-29",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
