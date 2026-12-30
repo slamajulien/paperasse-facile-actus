@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "je-saute-quasiment-un-repas-sur-deux",
+      "publie_le": "2026-12-30",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "\"Je saute quasiment un repas sur deux\" : à Noël, un repas solidaire pour lutter contre la précarité étudiante",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.letudiant.fr/lifestyle/je-saute-quasiment-un-repas-sur-deux-a-noel-un-repas-solidaire-pour-lutter-contre-la-precarite-etudiante.html",
+      "verifie_le": "2026-12-30",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
