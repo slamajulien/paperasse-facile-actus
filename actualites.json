@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "la-saisie-et-les-cessions-des-remunerations",
+      "publie_le": "2026-12-31",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "titre": "La saisie et les cessions des rémunérations",
+      "texte": "Lorsqu'un salarié a des dettes (pension alimentaire non versée, impôt dû au fisc, loyers impayés... ), il peut s'en acquitter volontairement en cédant une partie de sa rémunération à son créancier (c'est la cession du salaire).",
+      "source": "https://travail-emploi.gouv.fr/la-saisie-et-les-cessions-des-remunerations",
+      "verifie_le": "2026-12-31",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
