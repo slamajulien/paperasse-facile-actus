@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "mouvement-etudiant-le-gouvernement-opere-pour-que",
+      "publie_le": "2026-12-31",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Mouvement étudiant : « Le gouvernement opère pour que les universités recourent de manière systématique à la police »",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html",
+      "verifie_le": "2026-12-31",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
