@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "le-contrat-d-apprentissage",
+      "publie_le": "2026-12-31",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Le contrat d'apprentissage",
+      "texte": "Le contrat d’apprentissage est un contrat de travail conclu entre un employeur et un salarié.  Son objectif est de permettre à un jeune de suivre une formation générale, théorique et pratique, en vue d’acquérir un diplôme d'État (CAP, BAC, BTS, Licence, Master,…) ou un titre à finalité…",
+      "source": "https://travail-emploi.gouv.fr/le-contrat-dapprentissage",
+      "verifie_le": "2026-12-31",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
