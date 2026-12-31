@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "loic-artisan-chocolatier-la-periode-de-noel",
+      "publie_le": "2026-12-31",
+      "etiquette": "nouveau",
+      "theme": "aides",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Loïc, artisan chocolatier : \"la période de Noël, c'est intense\"",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.letudiant.fr/metiers/metiers---portraits-de-pros/loic-artisan-chocolatier-la-periode-de-noel-c-est-intense.html",
+      "verifie_le": "2026-12-31",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
