@@ -1,6 +1,20 @@
 {
   "actualites": [
     {
+      "id": "ce-qui-change-pour-les-etudiants-en",
+      "publie_le": "2027-01-01",
+      "etiquette": "nouveau",
+      "theme": "logement",
+      "pour_qui": [
+        "etudiant"
+      ],
+      "titre": "Ce qui change pour les étudiants en 2027",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.letudiant.fr/lifestyle/aides-financieres/ce-qui-change-pour-les-etudiants-en-2027.html",
+      "verifie_le": "2027-01-01",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
