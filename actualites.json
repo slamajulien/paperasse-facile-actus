@@ -1,6 +1,17 @@
 {
   "actualites": [
     {
+      "id": "emploi-les-cdi-partages-representent-ils-une",
+      "publie_le": "2027-01-02",
+      "etiquette": "nouveau",
+      "theme": "emploi",
+      "titre": "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
+      "texte": "À écrire : retrouve la page officielle (service-public.gouv.fr, etudiant.gouv.fr, caf.fr…) et mets son adresse dans « source ».",
+      "source": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%2Femploi%5D",
+      "verifie_le": "2027-01-02",
+      "a_verifier": true
+    },
+    {
       "id": "loyers-impayes-et-aides-au-logement-les",
       "publie_le": "2026-12-16",
       "etiquette": "nouveau",
